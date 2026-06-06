@@ -1,0 +1,15 @@
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\bin\Debug\ASYNCH_CLARION.exe.config
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\bin\Debug\ASYNCH_CLARION.exe
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\bin\Debug\ASYNCH_CLARION.pdb
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\ASYNCH_CLARION.csproj.AssemblyReference.cache
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\MainWindow.g.cs
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\App.g.cs
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\ASYNCH_CLARION_MarkupCompile.cache
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\ASYNCH_CLARION_MarkupCompile.lref
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\MainWindow.baml
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\ASYNCH_CLARION.g.resources
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\ASYNCH_CLARION.Properties.Resources.resources
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\ASYNCH_CLARION.csproj.GenerateResource.cache
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\ASYNCH_CLARION.csproj.CoreCompileInputs.cache
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\ASYNCH_CLARION.exe
+C:\Users\25-008s\source\repos\ASYNCH_CLARION\ASYNCH_CLARION\obj\Debug\ASYNCH_CLARION.pdb

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASYNCH_CLARION", "ASYNCH_CLARION\ASYNCH_CLARION.csproj", "{EE51FCFB-BAC7-4A60-B669-FBBF60B4C59D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE51FCFB-BAC7-4A60-B669-FBBF60B4C59D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE51FCFB-BAC7-4A60-B669-FBBF60B4C59D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE51FCFB-BAC7-4A60-B669-FBBF60B4C59D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE51FCFB-BAC7-4A60-B669-FBBF60B4C59D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {83B68C30-17EE-40FF-B249-8195586FC6E6}
+	EndGlobalSection
+EndGlobal
